@@ -1,0 +1,28 @@
+<div class="app-container">
+  <header class="app-header">
+    <h1>{{ title }}</h1>
+    <p>Welcome to the chatbot interface. Click the chat button below to start a conversation!</p>
+  </header>
+
+  <main class="app-content">
+    <div class="feature-card">
+      <h2>🤖 AI-Powered Chat</h2>
+      <p>Interact with our intelligent chatbot that can help answer your questions and assist you with various tasks.</p>
+    </div>
+
+    <div class="feature-card">
+      <h2>💬 Real-time Messaging</h2>
+      <p>Experience instant responses with our real-time chat interface.</p>
+    </div>
+
+    <div class="feature-card">
+      <h2>🔒 Secure & Private</h2>
+      <p>Your conversations are secure and private.</p>
+    </div>
+  </main>
+
+  <router-outlet />
+
+  <!-- Chatbot Component -->
+  <app-chatbot></app-chatbot>
+</div>
