@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LeetCode Git Sync</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { width: 300px; margin: 0; padding: 14px; font: 13px system-ui, sans-serif; }
+    h1 { font-size: 15px; margin: 0 0 10px; }
+    label { display: block; margin-bottom: 8px; }
+    input { box-sizing: border-box; width: 100%; margin-top: 3px; padding: 5px; }
+    button { padding: 6px 10px; margin: 0 4px 4px 0; cursor: pointer; }
+    #status { margin: 8px 0 0; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <h1>LeetCode Git Sync</h1>
+  <form id="settings">
+    <label>Solutions repository
+      <input id="repo" placeholder="owner/name" required>
+    </label>
+    <label>GitHub token
+      <input id="token" type="password" placeholder="github_pat_..." required>
+    </label>
+    <button type="submit">Save</button>
+  </form>
+  <hr>
+  <button id="full">Sync all (old + new)</button>
+  <button id="new">Sync new</button>
+  <p id="status" role="status"></p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
